@@ -1,4 +1,4 @@
 # stellar-horizon
 
-Development progress: step 2 of 8.
+Development progress: step 3 of 8.
 Language: java.
